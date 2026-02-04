@@ -1,5 +1,5 @@
 [project]
-name = "oci-documentation-mcp-server"
+name = "iflow-mcp_jin38324_oci-documentation-mcp-server"
 version = "0.0.1"
 description = "An  Model Context Protocol (MCP) server for OCI Documentation"
 readme = "README.md"
